@@ -1277,3 +1277,10 @@ Ethical Oversight: Safeway Guardian Council, Quantum Ethics Foundation
 — Adaptation from Wu Xing Computing Principles, Chapter 1
 
 May your consciousness expand, your wisdom deepen, and your systems find perfect harmony.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. TECHNICAL IMPLEMENTATION GUIDE`
+2. `2. WHITE PAPER`
